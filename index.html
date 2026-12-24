@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mama's Kitchen, premium Nigerian home-style food in Wuse II, Abuja. Order jollof rice, egusi soup, suya and more on WhatsApp." />
+  <meta name="theme-color" content="#123524" />
+  <title>Mama's Kitchen | Nigerian Restaurant in Abuja</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==============================
+       1. GLOBAL STYLES
+    ============================== */
+    :root {
+      --green: #123524;
+      --green-dark: #0d2419;
+      --cream: #faf6ee;
+      --gold: #c49a3c;
+      --gold-dark: #a87c22;
+      --charcoal: #242424;
+      --muted: #6b6b66;
+      --border: #eee3d2;
+      --whatsapp: #1faa55;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      font-family: "Inter", Arial, sans-serif;
+      background: var(--cream);
+      color: var(--charcoal);
+      line-height: 1.6;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+    }
+
+    h1, h2, h3 {
+      font-family: "Fraunces", Georgia, serif;
+      color: var(--green);
+      line-height: 1.12;
+    }
+
+    section {
+      padding: 96px 0;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin: 0 auto 50px;
+      text-align: center;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+    }
+
+    .section-head p {
+      color: var(--muted);
+      margin-top: 14px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #1d1605;
+    }
+
+    .btn-green {
+      background: var(--whatsapp);
+      color: #fff;
+    }
+
+    .btn-dark {
+      background: var(--green);
+      color: #fff;
+    }
+
+    .btn-outline {
+      border-color: rgba(255, 255, 255, 0.7);
+      color: #fff;
+    }
+
+    /* ==============================
+       2. NAVIGATION
+    ============================== */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 50;
+      background: rgba(250, 246, 238, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--green);
+      white-space: nowrap;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-dark);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 0;
+      font-size: 1.8rem;
+      cursor: pointer;
+      color: var(--green);
+    }
+
+    /* ==============================
+       3. HERO
+    ============================== */
+    .hero {
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      padding: 150px 0 90px;
+      color: #fff;
+      background:
+        linear-gradient(90deg, rgba(10, 35, 24, 0.94), rgba(10, 35, 24, 0.55)),
+        url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1800&q=80")
+        center / cover no-repeat;
+    }
+
+    .hero h1 {
+      max-width: 680px;
+      color: #fff;
+      font-size: clamp(3rem, 7vw, 5.2rem);
+    }
+
+    .hero h1 span {
+      color: #e8c877;
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: 22px 0 32px;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 1.1rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 38px;
+    }
+
+    .hero-badges span {
+      padding: 9px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      font-size: 0.92rem;
+    }
+
+    /* ==============================
+       4. ABOUT
+    ============================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .about-img {
+      position: relative;
+    }
+
+    .about-img img {
+      width: 100%;
+      height: 560px;
+      object-fit: cover;
+      border-radius: 28px;
+    }
+
+    .experience {
+      position: absolute;
+      left: 24px;
+      bottom: 24px;
+      background: #fff;
+      padding: 18px 22px;
+      border-radius: 18px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16);
+    }
+
+    .experience strong {
+      display: block;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.8rem;
+      color: var(--green);
+      line-height: 1;
+    }
+
+    .about-copy h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 18px;
+    }
+
+    .about-copy p {
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin: 24px 0;
+      font-weight: 500;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: var(--gold);
+      font-weight: 700;
+      margin-right: 10px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 32px;
+    }
+
+    .stats div {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      text-align: center;
+    }
+
+    .stats strong {
+      display: block;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.5rem;
+      color: var(--green);
+    }
+
+    .stats span {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    /* ==============================
+       5. MENU
+    ============================== */
+    .menu-section {
+      background: #fff;
+    }
+
+    .filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+
+    .filter-btn {
+      padding: 10px 20px;
+      border: 1px solid #ddd2bf;
+      border-radius: 999px;
+      background: #fff;
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--green);
+      border-color: var(--green);
+      color: #fff;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    .card {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      transition: 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 42px rgba(18, 53, 36, 0.13);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 24px;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: #e7efe9;
+      color: var(--green);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+    }
+
+    .price {
+      color: var(--gold-dark);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 12px 0 20px;
+    }
+
+    .order-link {
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .order-link:hover {
+      color: var(--gold-dark);
+    }
+
+    .price-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px 48px;
+      margin-top: 54px;
+    }
+
+    .price-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed #d8cbb4;
+    }
+
+    .price-item span:last-child {
+      font-weight: 700;
+      color: var(--gold-dark);
+      white-space: nowrap;
+    }
+
+    /* ==============================
+       6. REVIEWS
+    ============================== */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    .review {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 30px;
+    }
+
+    .stars {
+      color: var(--gold);
+      letter-spacing: 3px;
+      margin-bottom: 16px;
+    }
+
+    .review p {
+      color: var(--muted);
+    }
+
+    .review strong {
+      display: block;
+      margin-top: 20px;
+      color: var(--green);
+    }
+
+    .review span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* ==============================
+       7. CONTACT
+    ============================== */
+    .contact-section {
+      background: #fff;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .contact-info {
+      background: var(--green);
+      color: #fff;
+      border-radius: 24px;
+      padding: 36px;
+    }
+
+    .contact-info h3 {
+      color: #fff;
+      font-size: 1.8rem;
+      margin-bottom: 22px;
+    }
+
+    .info-item {
+      margin-bottom: 20px;
+    }
+
+    .info-item strong {
+      display: block;
+      color: #e8c877;
+      margin-bottom: 4px;
+    }
+
+    form {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 16px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      margin-top: 8px;
+      padding: 14px 16px;
+      border: 1px solid #ddd2bf;
+      border-radius: 12px;
+      background: #fff;
+      font: inherit;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: 2px solid var(--gold);
+      border-color: transparent;
+    }
+
+    textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    /* ==============================
+       8. FOOTER AND WHATSAPP BUTTON
+    ============================== */
+    footer {
+      background: var(--green-dark);
+      color: #d9e2db;
+      padding: 46px 0;
+      text-align: center;
+    }
+
+    footer .logo {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 14px 20px;
+      border-radius: 999px;
+      background: var(--whatsapp);
+      color: #fff;
+      font-weight: 700;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Scroll reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ==============================
+       9. MOBILE RESPONSIVE DESIGN
+    ============================== */
+    @media (max-width: 900px) {
+      .nav-order {
+        display: none;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 18px;
+        padding: 24px 4%;
+        background: var(--cream);
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 18px 34px rgba(0, 0, 0, 0.1);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .menu-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      section {
+        padding: 70px 0;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 130px 0 72px;
+      }
+
+      .menu-grid,
+      .reviews-grid,
+      .stats,
+      .price-list {
+        grid-template-columns: 1fr;
+      }
+
+      .about-img img {
+        height: 400px;
+      }
+
+      form,
+      .contact-info {
+        padding: 26px;
+      }
+
+      .whatsapp-float {
+        right: 16px;
+        bottom: 16px;
+        padding: 13px 17px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ==============================
+       NAVIGATION
+  ============================== -->
+  <header>
+    <div class="container nav">
+      <a href="#home" class="logo">Mama's <span>Kitchen</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn btn-dark nav-order" href="#" data-order="general" target="_blank" rel="noopener">
+        Order Now
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- ==============================
+       HERO SECTION
+  ============================== -->
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <p class="eyebrow">Wuse II, Abuja</p>
+        <h1>The taste of home, <span>served beautifully.</span></h1>
+        <p>
+          Smoky jollof, rich soups, grilled suya and generous Nigerian plates,
+          cooked fresh every day with love and premium ingredients.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-gold">View Our Menu</a>
+          <a href="#" class="btn btn-green" data-order="general" target="_blank" rel="noopener">
+            Order on WhatsApp
+          </a>
+        </div>
+
+        <div class="hero-badges">
+          <span>★ 4.9 customer rating</span>
+          <span>Fresh meals daily</span>
+          <span>Open 9:00 AM to 10:00 PM</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         ABOUT SECTION
+    ============================== -->
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-img reveal">
+          <img
+            src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1200&q=80"
+            alt="Cook preparing fresh food in the Mama's Kitchen kitchen"
+          />
+          <div class="experience">
+            <strong>12+</strong>
+            Years of home cooking
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow">About Us</p>
+          <h2>Food that feels like family.</h2>
+          <p>
+            Mama's Kitchen began with one simple belief: great Nigerian food
+            should taste generous, comforting and unforgettable.
+          </p>
+          <p>
+            Every pot is prepared in small batches, every pepper is blended
+            fresh, and every plate leaves our kitchen the way Mama would
+            serve it at home.
+          </p>
+
+          <ul class="check-list">
+            <li>Fresh ingredients every morning</li>
+            <li>Traditional recipes, premium presentation</li>
+            <li>Dine in, takeaway and WhatsApp ordering</li>
+          </ul>
+
+          <a href="#contact" class="btn btn-dark">Visit Us</a>
+
+          <div class="stats">
+            <div>
+              <strong>40+</strong>
+              <span>Dishes</span>
+            </div>
+            <div>
+              <strong>15k+</strong>
+              <span>Happy customers</span>
+            </div>
+            <div>
+              <strong>4.9</strong>
+              <span>Average rating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         MENU SECTION
+    ============================== -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Our Menu</p>
+          <h2>Customer favourites</h2>
+          <p>Generous portions, deep flavour and prices that make ordering easy.</p>
+        </div>
+
+        <div class="filters" aria-label="Filter menu">
+          <button class="filter-btn active" data-filter="all">All Dishes</button>
+          <button class="filter-btn" data-filter="mains">Mains</button>
+          <button class="filter-btn" data-filter="soups">Soups</button>
+          <button class="filter-btn" data-filter="grills">Grills</button>
+        </div>
+
+        <div class="menu-grid">
+          <article class="card reveal" data-category="mains">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=80" alt="Smoky jollof rice plate" />
+            <div class="card-body">
+              <span class="tag">Bestseller</span>
+              <div class="card-top">
+                <h3>Smoky Jollof and Chicken</h3>
+                <span class="price">₦6,500</span>
+              </div>
+              <p>Party style jollof rice, grilled chicken, fried plantain and coleslaw.</p>
+              <a href="#" class="order-link" data-order="Smoky Jollof and Chicken for ₦6,500" target="_blank" rel="noopener">Order this dish →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="soups">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=80" alt="Rich Nigerian soup" />
+            <div class="card-body">
+              <span class="tag">Traditional</span>
+              <div class="card-top">
+                <h3>Egusi and Pounded Yam</h3>
+                <span class="price">₦7,500</span>
+              </div>
+              <p>Rich egusi soup, leafy greens, assorted meat and smooth pounded yam.</p>
+              <a href="#" class="order-link" data-order="Egusi and Pounded Yam for ₦7,500" target="_blank" rel="noopener">Order this dish →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="grills">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80" alt="Grilled suya skewers" />
+            <div class="card-body">
+              <span class="tag">Spicy</span>
+              <div class="card-top">
+                <h3>Beef Suya Platter</h3>
+                <span class="price">₦5,500</span>
+              </div>
+              <p>Charcoal grilled beef, yaji spice, onions, tomatoes and cucumber.</p>
+              <a href="#" class="order-link" data-order="Beef Suya Platter for ₦5,500" target="_blank" rel="noopener">Order this dish →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="mains">
+            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=1000&q=80" alt="Ofada rice with pepper sauce" />
+            <div class="card-body">
+              <span class="tag">Chef's Choice</span>
+              <div class="card-top">
+                <h3>Ofada Rice and Ayamase</h3>
+                <span class="price">₦7,000</span>
+              </div>
+              <p>Local ofada rice with rich green pepper sauce and assorted meat.</p>
+              <a href="#" class="order-link" data-order="Ofada Rice and Ayamase for ₦7,000" target="_blank" rel="noopener">Order this dish →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="soups">
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=1000&q=80" alt="Catfish pepper soup" />
+            <div class="card-body">
+              <span class="tag">Hot and Fresh</span>
+              <div class="card-top">
+                <h3>Catfish Pepper Soup</h3>
+                <span class="price">₦8,500</span>
+              </div>
+              <p>Fragrant pepper soup, tender catfish, scent leaves and yam.</p>
+              <a href="#" class="order-link" data-order="Catfish Pepper Soup for ₦8,500" target="_blank" rel="noopener">Order this dish →</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="mains">
+            <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=1000&q=80" alt="Special fried rice plate" />
+            <div class="card-body">
+              <span class="tag">Family Favourite</span>
+              <div class="card-top">
+                <h3>Special Fried Rice and Turkey</h3>
+                <span class="price">₦6,800</span>
+              </div>
+              <p>Colourful fried rice, grilled turkey, plantain and fresh salad.</p>
+              <a href="#" class="order-link" data-order="Special Fried Rice and Turkey for ₦6,800" target="_blank" rel="noopener">Order this dish →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="price-list reveal">
+          <div class="price-item"><span>Efo Riro and Swallow</span><span>₦7,200</span></div>
+          <div class="price-item"><span>Small Chops Platter</span><span>₦4,500</span></div>
+          <div class="price-item"><span>Grilled Chicken and Chips</span><span>₦6,000</span></div>
+          <div class="price-item"><span>Moi Moi and Akara Combo</span><span>₦3,500</span></div>
+          <div class="price-item"><span>Fresh Zobo Drink</span><span>₦1,500</span></div>
+          <div class="price-item"><span>Chapman</span><span>₦2,500</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         REVIEWS SECTION
+    ============================== -->
+    <section id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Customer Reviews</p>
+          <h2>Loved across Abuja</h2>
+          <p>Real comfort, generous portions and service that keeps people coming back.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review reveal">
+            <div class="stars">★★★★★</div>
+            <p>"The jollof tastes like a proper party. Smoky, rich and the chicken was perfectly grilled."</p>
+            <strong>Aisha Bello</strong>
+            <span>Wuse II</span>
+          </article>
+
+          <article class="review reveal">
+            <div class="stars">★★★★★</div>
+            <p>"The egusi and pounded yam reminded me of home. Fresh, generous and service was fast."</p>
+            <strong>Chinedu Okafor</strong>
+            <span>Maitama</span>
+          </article>
+
+          <article class="review reveal">
+            <div class="stars">★★★★★</div>
+            <p>"Suya platter and zobo are my weekend ritual now. Ordering on WhatsApp took one minute."</p>
+            <strong>Fatima Yusuf</strong>
+            <span>Garki</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         CONTACT SECTION
+    ============================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Contact Us</p>
+          <h2>Visit or order today</h2>
+          <p>Send us a message and we will confirm your order on WhatsApp.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>Mama's Kitchen</h3>
+
+            <div class="info-item">
+              <strong>Address</strong>
+              14 Adetokunbo Ademola Crescent,<br />
+              Wuse II, Abuja, Nigeria
+            </div>
+
+            <div class="info-item">
+              <strong>Opening Hours</strong>
+              Monday to Sunday<br />
+              9:00 AM to 10:00 PM
+            </div>
+
+            <div class="info-item">
+              <strong>Phone and WhatsApp</strong>
+              +234 800 000 0000
+            </div>
+
+            <div class="info-item">
+              <strong>Email</strong>
+              hello@mamaskitchen.ng
+            </div>
+          </div>
+
+          <form id="orderForm" class="reveal">
+            <label>
+              Your name
+              <input type="text" id="customerName" placeholder="Enter your name" required />
+            </label>
+
+            <label>
+              Phone number
+              <input type="tel" id="customerPhone" placeholder="Enter your phone number" />
+            </label>
+
+            <label>
+              Your order or message
+              <textarea id="customerMessage" placeholder="Example: I would like 2 plates of jollof rice and chicken for delivery." required></textarea>
+            </label>
+
+            <button type="submit" class="btn btn-green">
+              Send Order on WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==============================
+       FOOTER
+  ============================== -->
+  <footer>
+    <div class="container">
+      <div class="logo">Mama's <span>Kitchen</span></div>
+      <p>Premium Nigerian home-style food in Abuja.</p>
+      <p>© <span id="year"></span> Mama[STRIPPED 923 bytes]s Kitchen, I would like to place an order."
+        : "Hello Mama's Kitchen, I would like to order " + dish + ".";
+
+      button.href =
+        "https://wa.me/" + WHATSAPP_NUMBER +
+        "?text=" + encodeURIComponent(message);
+    });
+
+    // Mobile menu open and close
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", function () {
+      const isOpen = navLinks.classList.toggle("active");
+      menuBtn.setAttribute("aria-expanded", isOpen);
+      menuBtn.textContent = isOpen ? "✕" : "☰";
+    });
+
+    navLinks.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        navLinks.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    // Menu category filter
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const menuCards = document.querySelectorAll(".card");
+
+    filterButtons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        filterButtons.forEach(function (btn) {
+          btn.classList.remove("active");
+        });
+
+        button.classList.add("active");
+        const filter = button.dataset.filter;
+
+        menuCards.forEach(function (card) {
+          const shouldShow =
+            filter === "all" || card.dataset.category === filter;
+
+          card.style.display = shouldShow ? "block" : "none";
+        });
+      });
+    });
+
+    // Contact form sends the message to WhatsApp
+    document.getElementById("orderForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const name = document.getElementById("customerName").value.trim();
+      const phone = document.getElementById("customerPhone").value.trim();
+      const message = document.getElementById("customerMessage").value.trim();
+
+      const fullMessage =
+        "Hello Mama's Kitchen, my name is " + name + ".\n" +
+        "Phone: " + (phone || "Not provided") + "\n" +
+        "Order: " + message;
+
+      window.open(
+        "https://wa.me/" + WHATSAPP_NUMBER +
+        "?text=" + encodeURIComponent(fullMessage),
+        "_blank"
+      );
+    });
+
+    // Reveal sections gently while scrolling
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal").forEach(function (element) {
+      observer.observe(element);
+    });
+
+    // Automatic copyright year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
